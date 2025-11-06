@@ -5,11 +5,11 @@ using TeamsClientApiSample;
 
 string endpoint = "127.0.0.1";
 int port = 8124;
-string protocolVersion = "1.0.0";
-string manufacturer = "Elgato";
-string device = "Stream%20Deck";
-string app = "Stream%20Deck";
-string appVersion = "1.0.39";
+string protocolVersion = Uri.EscapeDataString("1.0.0");
+string manufacturer    = Uri.EscapeDataString("Elgato");
+string device          = Uri.EscapeDataString("Martin");
+string app             = Uri.EscapeDataString("Martin's Test App");
+string appVersion      = Uri.EscapeDataString("1.3.37");
 
 var ws = new ClientWebSocket();
 
